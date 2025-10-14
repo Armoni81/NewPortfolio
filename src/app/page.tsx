@@ -9,12 +9,6 @@ export default function Home() {
     <Bio />
      
     </section>
-  
-  
-  
-
-
-
       <section className="min-h-screen flex items-center justify-center">
         <Bio></Bio>
       </section>
